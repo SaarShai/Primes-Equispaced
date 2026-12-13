@@ -1,3 +1,5 @@
+> **Archived research workspace.** Curated, citable results now live at [github.com/SaarShai/mathematics](https://github.com/SaarShai/mathematics). This repository is read-only, and existing links keep working. It holds exploratory notes and calculations; cite a specific release or commit.
+
 # Primes-Equispaced — Farey Research Repo
 
 Math research repo. Two coexisting tracks (Theorem B / C1 mechanism) plus a sibling track (Δ-machine framework). Some Lean 4 formalization (Mathlib 4.28.0).

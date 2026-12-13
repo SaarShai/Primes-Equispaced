@@ -1,6 +1,6 @@
 # Email Draft: Data Request to Hristov et al.
 
-**To:** Ivan Hristov (ihristov@fmi.uni-sofia.bg) -- corresponding author
+**To:** Ivan Hristov ([address removed]) -- corresponding author
 **Subject:** Free-group word classification for your 4,860 free-fall orbits (arXiv:2503.00432)
 
 ---
