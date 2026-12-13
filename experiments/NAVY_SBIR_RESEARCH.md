@@ -222,7 +222,7 @@ https://www.dodsbirsttr.mil/submissions/
 | DoD Topic Search | https://www.dodsbirsttr.mil/topics-app/ |
 | SBIR.gov (registration) | https://www.sbir.gov |
 | SAM.gov (entity registration) | https://sam.gov |
-| DoD SBIR Help Desk | DoDSBIRSupport@reisystems.com |
+| DoD SBIR Help Desk | [address removed] |
 | N251-060 Topic Page | https://navysbir.us/n25_1/N251-060.htm |
 | N252-100 Topic Page | https://www.navysbir.com/n25_2/N252-100.htm |
 

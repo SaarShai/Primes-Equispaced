@@ -171,11 +171,11 @@ The question is whether this structure extends from the restricted Lissajous cas
 ### Tier 1: Direct collaborators with complementary expertise
 
 1. **Hiroaki Nakamura** (Osaka University) -- proved the Farey tessellation / Christoffel word connection for Lissajous 3-braids. Has the exact mathematical toolkit needed.
-   - Contact: nakamura@math.sci.osaka-u.ac.jp (from paper affiliations)
+   - Contact: [address removed] (from paper affiliations)
    - Approach: "We want to extend your Lissajous 3-braid / Farey tessellation results to the full Li-Liao catalog of 695+ orbits"
 
 2. **Xiaoming Li and Shijun Liao** (Shanghai Jiao Tong University) -- created the orbit catalogs, maintain the GitHub repo and SJTU database.
-   - Contact: sjliao@sjtu.edu.cn (from publications)
+   - Contact: [address removed] (from publications)
    - Approach: "We have a number-theoretic framework that may explain the quasi-Kepler third law and progenitor sequence structure"
 
 3. **Veljko Dmitrasinovic** (Belgrade) -- established the period-topology linear law, co-discovered the original 13 orbits.

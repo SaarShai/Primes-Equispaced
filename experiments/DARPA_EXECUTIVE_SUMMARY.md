@@ -88,4 +88,4 @@ The following artifacts exist and are available for review:
 
 *This summary references formally verified results (Lean 4 proof assistant, Mathlib library). All collision-freedom guarantees cited are machine-checked. Computational verification extends through p = 49,999. Full technical report and simulation data available upon request.*
 
-*Contact: HR001125S0011@darpa.mil (BAA Coordinator) | Executive Summary deadline: April 17, 2026*
+*Contact: [address removed] (BAA Coordinator) | Executive Summary deadline: April 17, 2026*

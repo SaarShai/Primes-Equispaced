@@ -75,9 +75,9 @@ Saar Shai
 3. Upload manuscript + figures
 4. Select subject area: Number Theory / Computational
 5. Suggest reviewers (optional but helpful):
-   - Andrew Granville (granville@dms.umontreal.ca)
-   - Kannan Soundararajan (ksound@stanford.edu)
-   - Michael Rubinstein (mrubinst@uwaterloo.ca)
+   - Andrew Granville ([address removed])
+   - Kannan Soundararajan ([address removed])
+   - Michael Rubinstein ([address removed])
 
 ### Cover letter template:
 ```
@@ -275,7 +275,7 @@ Paper: [arXiv link]
 ### Tier 4: Companies (AMR applications)
 
 **Cesium** (cesium.com) — planetary terrain LOD
-- Contact: engineering@cesium.com
+- Contact: [address removed]
 - Pitch: crack-free LOD hierarchy via Farey neighbor property
 
 **Ansys** — CFD shock-capturing
